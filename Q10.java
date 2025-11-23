@@ -19,5 +19,5 @@ public class Q10 {
         w2.update();
 
         System.out.println("Final Shared Value = " + Helper.sharedValue);
-    }
+        System.out.println("Checking the github updation");    }
 }
